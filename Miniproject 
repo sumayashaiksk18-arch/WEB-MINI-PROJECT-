@@ -1,0 +1,251 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>DreamVista International School</title>
+
+<style>
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Georgia, serif;
+    background-color: lavender;
+    color: midnightblue;
+}
+
+header {
+    background-color: midnightblue;
+    color: white;
+    text-align: center;
+    padding: 35px;
+    border-bottom: 4px solid goldenrod;
+}
+
+header h1 {
+    color: gold;
+    font-size: 45px;
+    letter-spacing: 5px;
+}
+
+header h2 {
+    color: white;
+    font-size: 22px;
+    margin-top: 8px;
+}
+
+header p {
+    color: pink;
+    font-style: italic;
+    font-size: 18px;
+    margin-top: 12px;
+}
+
+nav {
+    background-color: navy;
+    text-align: center;
+    padding: 20px;
+}
+
+nav a {
+    color: lightgoldenrodyellow;
+    text-decoration: none;
+    margin: 18px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: hotpink;
+}
+
+.container {
+    padding: 30px;
+}
+
+.welcome {
+    background-color: white;
+    color: midnightblue;
+    text-align: center;
+    padding: 55px 20px;
+    border-radius: 20px;
+    border: 2px solid goldenrod;
+    margin-bottom: 30px;
+}
+
+.welcome h2 {
+    color: navy;
+    font-size: 34px;
+    margin-bottom: 15px;
+}
+
+.welcome p {
+    color: deeppink;
+    font-size: 19px;
+    font-style: italic;
+}
+
+.welcome h3 {
+    color: darkgoldenrod;
+    margin-top: 20px;
+}
+
+.cards {
+    display: flex;
+    gap: 22px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background-color: white;
+    color: midnightblue;
+    padding: 30px 20px;
+    flex: 1;
+    min-width: 200px;
+    text-align: center;
+    border-radius: 18px;
+    border: 2px solid goldenrod;
+    box-shadow: 0 7px 16px gray;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-7px);
+}
+
+.card h3 {
+    color: navy;
+    font-size: 23px;
+    margin-bottom: 18px;
+}
+
+.card p {
+    background-color: pink;
+    color: midnightblue;
+    padding: 12px;
+    border-radius: 25px;
+    font-weight: bold;
+}
+
+.announcement {
+    background-color: white;
+    color: darkslateblue;
+    padding: 30px;
+    margin-top: 30px;
+    border-radius: 18px;
+    border-left: 6px solid goldenrod;
+    box-shadow: 0 5px 15px gray;
+}
+
+.announcement h2 {
+    color: navy;
+    margin-bottom: 18px;
+    font-size: 26px;
+}
+
+.announcement p {
+    color: darkslateblue;
+    margin: 12px 0;
+    font-size: 16px;
+}
+
+.motto {
+    background-color: lavender;
+    color: deeppink;
+    text-align: center;
+    font-size: 21px;
+    font-style: italic;
+    padding: 25px;
+}
+
+footer {
+    background-color: midnightblue;
+    color: lightgoldenrodyellow;
+    text-align: center;
+    padding: 28px;
+    margin-top: 20px;
+    border-top: 4px solid goldenrod;
+    line-height: 2;
+}
+
+footer p {
+    color: lightgoldenrodyellow;
+    font-size: 15px;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>✦ DREAMVISTA ✦</h1>
+    <h2>INTERNATIONAL SCHOOL</h2>
+    <p>Dream • Learn • Grow</p>
+</header>
+
+<nav>
+    <a href="#">Home</a>
+    <a href="#">About</a>
+    <a href="#">Students</a>
+    <a href="#">Facilities</a>
+    <a href="#">Contact</a>
+</nav>
+
+<div class="container">
+
+    <div class="welcome">
+        <h2>Welcome to DreamVista</h2>
+        <p>Where Education Builds a Better Tomorrow...</p>
+        <h3>EXCELLENCE • KNOWLEDGE • SUCCESS</h3>
+    </div>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>♛ Our Students</h3>
+            <p>1000+ Happy Learners</p>
+        </div>
+
+        <div class="card">
+            <h3>✦ Our Teachers</h3>
+            <p>80+ Dedicated Teachers</p>
+        </div>
+
+        <div class="card">
+            <h3>✎ Classes</h3>
+            <p>Nursery to 12th Grade</p>
+        </div>
+
+        <div class="card">
+            <h3>❖ Facilities</h3>
+            <p>Library, Labs & More</p>
+        </div>
+
+    </div>
+
+    <div class="announcement">
+        <h2>✦ Latest Announcements</h2>
+        <p>★ Admissions are now open for the new academic year!</p>
+        <p>★ Annual Day Celebrations coming soon.</p>
+        <p>★ Parent-Teacher Meeting on Saturday.</p>
+    </div>
+
+    <div class="motto">
+        "Be the best version of yourself."
+    </div>
+
+</div>
+
+<footer>
+    <p>✉ info@dreamvista.edu.in</p>
+    <p>DreamVista International School</p>
+    <p>© 2026 All Rights Reserved.</p>
+    <p>Dream • Learn • Grow</p>
+</footer>
+
+</body>
+</html>
